@@ -12,10 +12,10 @@
   "devDependencies": {
     "eslint": "^8.29.0",
     "eslint-config-google": "^0.14.0",
-    "nodemon": "^2.0.20"
+    "nodemon": "^3.1.9"
   },
   "dependencies": {
     "@hapi/hapi": "^21.1.0",
-     "nanoid": ">=5.0.9"
+    "nanoid": ">=5.0.9"
   }
 }
